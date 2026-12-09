@@ -1,0 +1,177 @@
+// Choreo version 1
+event loop "loop"
+{
+  time 12.283762 -1.000000
+  param "6.366000"
+  loopcount "255"
+}
+actor "Engineer"
+{
+  channel "Engineer"
+  {
+    event sequence "item_preview"
+    {
+      time 0.000000 12.300000
+      param "taunt_tex_support_a1"
+      fixedlength
+    }
+  }
+  channel "face"
+  {
+    event expression "player\engineer\emotion\emotion/"
+    {
+      time 0.027777 12.319442
+      param "player\engineer\emotion\emotion"
+      param2 "happySmall"
+      event_ramp
+      {
+        0.0000 1.0000
+        1.2720 0.9647
+        1.4720 0.0157
+        2.4620 0.0000
+        2.8620 1.0000
+      }
+    }
+    event expression "player\engineer\phonemes\phonemes/ow"
+    {
+      time -0.013889 12.291668
+      param "player\engineer\phonemes\phonemes"
+      param2 "ow"
+      event_ramp
+      {
+        1.3060 0.0000
+        1.4980 0.9686
+        1.5220 0.9843
+        1.6080 0.9843
+        1.7600 0.9490
+        2.1480 0.9804
+        2.3440 0.9451
+        2.4700 0.9922
+        2.5160 0.9922
+        2.5460 1.0000
+        2.6320 0.9451
+        3.0040 0.0000
+      }
+    }
+  }
+  channel "sound effects"
+  {
+    event speak "tex_support_keyboard_1second"
+    {
+      time 6.411622 7.605182
+      param "tex_support_keyboard_1second"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "tex_support_keyboard_1second"
+    {
+      time 9.382364 10.465901
+      param "tex_support_keyboard_1second"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "tex_support_keyboard_enter"
+    {
+      time 8.278048 8.704170
+      param "tex_support_keyboard_enter"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "tex_support_keyboard_1second"
+    {
+      time 7.325321 8.518881
+      param "tex_support_keyboard_1second"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "tex_support_keyboard_1second"
+    {
+      time 10.335390 11.319789
+      param "tex_support_keyboard_1second"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "tex_support_keyboard_1second"
+    {
+      time 11.335390 12.528950
+      param "tex_support_keyboard_1second"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "Taunt.SoldierClothesRustle"
+    {
+      time 1.014989 1.589320
+      param "Taunt.SoldierClothesRustle"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "Taunt.Soldier02GrenadeCatch"
+    {
+      time 3.238203 3.341514
+      param "Taunt.Soldier02GrenadeCatch"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "PDA.EngineerClothesRustleLight"
+    {
+      time 4.437460 5.089025
+      param "PDA.EngineerClothesRustleLight"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "tex_support_keyboard_enter"
+    {
+      time 5.934296 6.223457
+      param "tex_support_keyboard_single"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "tex_support_keyboard_enter"
+    {
+      time 6.107907 6.397068
+      param "tex_support_keyboard_single"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+  }
+  channel "Voicelines"
+  {
+    event speak "tex_support_voice_coffee_A"
+    {
+      time 1.415193 -1.000000
+      param "tex_support_voice_coffee_A"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "tex_support_voice_coffee_B"
+    {
+      time 4.642705 -1.000000
+      param "tex_support_voice_coffee_B"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+  }
+}
+scalesettings
+{
+  "CChoreoView" "100"
+  "SceneRampTool" "100"
+  "ExpressionTool" "100"
+  "GestureTool" "100"
+  "RampTool" "100"
+}
+fps 60
+snap off

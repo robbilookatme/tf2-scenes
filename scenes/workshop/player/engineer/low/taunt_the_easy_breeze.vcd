@@ -1,0 +1,106 @@
+// Choreo version 1
+actor "Engineer"
+{
+  channel "Engineer"
+  {
+    event sequence "taunt_the_easy_breeze_engineer"
+    {
+      time 0.000000 4.800000
+      param "taunt_the_easy_breeze_engineer"
+      fixedlength
+    }
+  }
+  channel "face"
+  {
+    event speak "Taunt.YetiStandeeEngineerHopStep"
+    {
+      time 0.247234 0.472903
+      param "Taunt.YetiStandeeEngineerHopStep"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "engineer_item_preview_engineer_taunt_yeti_standee_equipment_jingle"
+    {
+      time 0.009950 0.300925
+      param "engineer_item_preview_taunt_equipment_jingle4"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "demo_taunt_the_final_score_demo_cyoa_pda_clothes_rustle_light"
+    {
+      time 1.346665 1.647119
+      param "demo_taunt_roar_owar_taunt_clothes_swipe"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "soldier_item_preview_soldier_taunt_knuckle_crack"
+    {
+      time 3.561841 3.881024
+      param "soldier_item_preview_soldier_taunt_knuckle_crack"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "engineer_item_preview_engineer_cyoa_pda_clothes_rustle_light"
+    {
+      time 3.332960 3.907291
+      param "engineer_taunt_the_final_score_engineer_taunt_clothes_swipe2"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "engineer_taunt_texas_twirl_em_cyoa_pda_equipment"
+    {
+      time 4.055504 4.568973
+      param "engineer_taunt_texas_twirl_em_taunt_equipment_jingle3"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "engineer_taunt_the_easy_breeze_yawn"
+    {
+      time 0.017413 1.458751
+      param "engineer_taunt_the_easy_breeze_yawn"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "Weapon_Gunslinger.ThreeHit"
+    {
+      time 1.595838 2.672618
+      param "Weapon_Gunslinger.ThreeHit"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "engineer_taunt_the_easy_breeze"
+    {
+      time 1.327944 4.358148
+      param "engineer_taunt_the_easy_breeze"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "demo_taunt_bear_hug_demo_taunt_yeti_standee_demo_step4"
+    {
+      time 4.474654 4.800000
+      param "demo_taunt_bear_hug_demo_taunt_yeti_standee_demo_step4"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+  }
+}
+scalesettings
+{
+  "CChoreoView" "100"
+  "SceneRampTool" "100"
+  "ExpressionTool" "100"
+  "GestureTool" "100"
+  "RampTool" "100"
+}
+fps 60
+snap off

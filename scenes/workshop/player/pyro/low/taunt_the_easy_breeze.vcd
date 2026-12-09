@@ -1,0 +1,111 @@
+// Choreo version 1
+event stoppoint "end"
+{
+  time 4.597193 -1.000000
+  param "noaction"
+}
+actor "Pyro"
+{
+  channel "Pyro"
+  {
+    event sequence "taunt_the_easy_breeze_pyro"
+    {
+      time 0.000000 4.600000
+      param "taunt_the_easy_breeze_pyro"
+      fixedlength
+    }
+  }
+  channel "face"
+  {
+    event speak "pyro_spring_rider_taunt_clothes_swipe2"
+    {
+      time 1.066667 1.472245
+      param "PDA.Swipe"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "pyro_taunt_friendly_fire_taunt_equipment_jingle"
+    {
+      time -0.001818 0.649747
+      param "PDA.PyroClothesRustleLight"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "pyro_taunt_roasty_toasty_taunt_clothes_swipe"
+    {
+      time 1.139041 1.439494
+      param "pyro_taunt_roasty_toasty_taunt_clothes_swipe"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "Taunt.YetiStandeePyroStep"
+    {
+      time 4.320222 4.545891
+      param "Taunt.YetiStandeePyroStep"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "pyro_taunt_the_easy_breeze_yawn"
+    {
+      time 0.161722 1.748956
+      param "pyro_taunt_the_easy_breeze_yawn"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "pyro_taunt_the_easy_breeze"
+    {
+      time 2.123446 4.436734
+      param "pyro_taunt_the_easy_breeze"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "heavy_taunt_soviet_strongarm_taunt_clothes_rustle"
+    {
+      time 2.190909 3.900115
+      param "heavy_taunt_soviet_strongarm_taunt_clothes_rustle"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "pyro_spring_rider_taunt_equipment_jingle3short"
+    {
+      time 2.315151 2.828620
+      param "pyro_spring_rider_taunt_equipment_jingle3short"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "Taunt.SoldierKnuckleCrack"
+    {
+      time 1.709091 2.028275
+      param "Taunt.SoldierKnuckleCrack"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "Taunt.YetiStandeePyroStep"
+    {
+      time 0.295980 0.521649
+      param "Taunt.YetiStandeePyroStep"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+  }
+}
+scalesettings
+{
+  "CChoreoView" "100"
+  "SceneRampTool" "100"
+  "ExpressionTool" "100"
+  "GestureTool" "100"
+  "RampTool" "100"
+}
+fps 60
+snap off

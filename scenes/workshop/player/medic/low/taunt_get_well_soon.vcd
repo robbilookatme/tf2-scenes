@@ -1,0 +1,214 @@
+// Choreo version 1
+actor "medic"
+{
+  channel "medic"
+  {
+    event sequence "item_preview"
+    {
+      time 0.000000 5.600000
+      param "taunt_get_well_soon"
+      fixedlength
+    }
+  }
+  channel "face"
+  {
+    event flexanimation "expressions"
+    {
+      time 0.010000 5.600000
+      param ""
+      flexanimations samples_use_time
+      {
+        "CloseLid" combo
+        {
+          0.3636 0.4941 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          0.3909 0.4941 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          0.4682 0.8667 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          0.5739 1.0000 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          0.6826 0.5137 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          0.7304 0.5059 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          1.1043 0.5059 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          1.1223 0.5059 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          1.1739 1.0000 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          1.2418 0.5059 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          1.2609 0.5059 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          1.2811 0.5255 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          1.3478 0.9255 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          1.4077 0.5137 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          1.4261 0.5137 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          1.8219 0.4941 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          1.8594 0.4941 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          2.0563 0.9451 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          2.1750 1.0000 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          2.5562 1.0000 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          2.8762 0.9451 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          2.9143 0.9569 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          3.1238 0.4549 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          3.1905 0.4863 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          3.3000 0.4863 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+        }
+        {
+        }
+        "mad"
+        {
+          1.8531 0.0000 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          2.0875 0.6549 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          2.2844 0.6941 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          2.5094 0.8157 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          2.8762 0.8157 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          2.9714 0.7765 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          3.4957 0.3647 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          4.0684 0.3255 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          4.4211 0.3255 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          4.4684 0.3255 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          4.8789 0.0000 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+        }
+        "yellingUpper"
+        {
+          0.6960 0.0000 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          0.7940 0.4549 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          0.8420 0.4667 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          0.9960 0.3569 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          1.2120 0.3765 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          1.2760 0.3765 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          1.8562 0.3569 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          2.2000 0.1373 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          2.5469 0.1255 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          2.8667 0.1255 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          3.2789 0.1451 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          3.6000 0.3059 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          3.9789 0.3373 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          4.5842 0.0353 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+        }
+        "scaredUpper"
+        {
+          0.0620 0.0000 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          0.1500 0.3059 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          0.3120 0.4745 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          0.3320 0.4745 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          0.7020 0.4941 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          0.8880 0.4667 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          1.0500 0.3255 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          1.2140 0.3255 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          1.8500 0.3137 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          3.2316 0.3059 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          3.5737 0.4471 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          3.9053 0.4745 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          4.5947 0.4471 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+          5.0421 0.4039 curve_catmullrom_normalize_x_to_curve_catmullrom_normalize_x
+        }
+      }
+    }
+  }
+  channel "sound"
+  {
+    event speak "Taunt.SoldierClothesRustle"
+    {
+      time 0.445791 1.020122
+      param "Taunt.SoldierClothesRustle"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "Taunt.WorkOutHand1"
+    {
+      time 0.845791 1.328694
+      param "Taunt.WorkOutHand1"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "Taunt.Heavy03EquipmentJingle"
+    {
+      time 2.015488 2.528957
+      param "Taunt.Heavy03EquipmentJingle"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "Taunt.WorkOutFoot1"
+    {
+      time 0.715488 0.976282
+      param "Taunt.WorkOutFoot1"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "Taunt.Soldier03ClothesSwipe"
+    {
+      time 1.985185 2.285639
+      param "Taunt.Soldier03ClothesSwipe"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "Taunt.SoldierClothesRustle"
+    {
+      time 3.433670 4.008001
+      param "Taunt.SoldierClothesRustle"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "Pottery.Break"
+    {
+      time 4.054883 5.508398
+      param "Pottery.Break"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "Concrete_Block.ImpactHard"
+    {
+      time 4.057912 4.589023
+      param "Concrete_Block.ImpactHard"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "Taunt.WorkOutFoot2"
+    {
+      time 5.215487 5.509138
+      param "Taunt.WorkOutFoot2"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "Weapon_SMG.Draw"
+    {
+      time 5.133669 5.600000
+      param "Weapon_SMG.Draw"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+  }
+  channel "Voicelines"
+  {
+    event speak "taunt_get_well_soon_medic_A"
+    {
+      time 0.584848 -1.000000
+      param "taunt_get_well_soon_medic_A"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "taunt_get_well_soon_medic_B"
+    {
+      time 3.581820 3.657285
+      param "taunt_get_well_soon_medic_B"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+  }
+}
+scalesettings
+{
+  "CChoreoView" "100"
+  "SceneRampTool" "100"
+  "ExpressionTool" "100"
+  "GestureTool" "100"
+  "RampTool" "100"
+}
+fps 60
+snap off

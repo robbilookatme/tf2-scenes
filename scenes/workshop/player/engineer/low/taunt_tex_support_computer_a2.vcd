@@ -1,0 +1,38 @@
+// Choreo version 1
+event loop "loop"
+{
+  time 10.547651 -1.000000
+  param "4.633000"
+  loopcount "255"
+}
+actor "Engineer"
+{
+  channel "Engineer"
+  {
+    event sequence "item_preview"
+    {
+      time 0.000000 10.566667
+      param "taunt_tex_support_a2"
+      fixedlength
+    }
+  }
+  channel "face"
+  {
+  }
+  channel "sound effects"
+  {
+  }
+  channel "Voicelines"
+  {
+  }
+}
+scalesettings
+{
+  "CChoreoView" "100"
+  "SceneRampTool" "100"
+  "ExpressionTool" "100"
+  "GestureTool" "100"
+  "RampTool" "100"
+}
+fps 60
+snap off

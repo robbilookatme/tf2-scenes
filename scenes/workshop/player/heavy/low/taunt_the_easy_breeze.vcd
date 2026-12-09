@@ -1,0 +1,113 @@
+// Choreo version 1
+actor "Heavy"
+{
+  channel "Heavy"
+  {
+    event sequence "taunt_the_easy_breeze_heavy"
+    {
+      time -0.031250 4.768750
+      param "taunt_the_easy_breeze_heavy"
+      fixedlength
+    }
+  }
+  channel "face"
+  {
+    event speak "Taunt.YetiStandeeHeavyStep"
+    {
+      time 0.142282 0.758155
+      param "Taunt.YetiStandeeHeavyStep"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "heavy_taunt_neck_snap_heavy_taunt_yeti_standee_heavy_equipment_light1"
+    {
+      time 0.019482 0.593813
+      param "demo_item_preview_demo_taunt_clothes_swipe2"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "Taunt.SoldierKnuckleCrack"
+    {
+      time 2.146807 2.465991
+      param "Taunt.SoldierKnuckleCrack"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "heavy_taunt_neck_snap_heavy_taunt_clothes_swipe2"
+    {
+      time 2.898292 3.472623
+      param "heavy_taunt_neck_snap_heavy_taunt_clothes_swipe2"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "heavy_tauntrussian_rubdown_taunt_clothes_rustle"
+    {
+      time 3.780284 4.768750
+      param "demo_item_preview_demo_taunt_clothes_rustle"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "Taunt.YetiStandeeHeavyStep"
+    {
+      time 4.079857 4.560854
+      param "pyro_taunt_friendly_fire_taunt_yeti_standee_soldier_step3"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "heavy_taunt_the_final_score_heavy_taunt_equipment_jingle3short"
+    {
+      time 0.012820 0.526289
+      param "heavy_taunt_the_final_score_heavy_taunt_equipment_jingle3short"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "heavy_taunt_the_easy_breeze_yawn"
+    {
+      time 0.075521 1.770577
+      param "heavy_taunt_the_easy_breeze_yawn"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "heavy_taunt_the_easy_breeze"
+    {
+      time 1.773438 4.405457
+      param "heavy_taunt_the_easy_breeze"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event expression "upperAngry2"
+    {
+      time 0.015625 4.718750
+      param "player\heavy\emotion\emotion"
+      param2 "upperAngry2"
+      event_ramp
+      {
+        0.1340 0.4706
+        1.6360 0.4627
+        2.0160 0.1451
+        2.7060 0.0824
+        3.2100 0.4353
+        4.1540 0.4078
+      }
+    }
+  }
+}
+scalesettings
+{
+  "CChoreoView" "100"
+  "SceneRampTool" "100"
+  "ExpressionTool" "100"
+  "GestureTool" "100"
+  "RampTool" "100"
+}
+fps 60
+snap off

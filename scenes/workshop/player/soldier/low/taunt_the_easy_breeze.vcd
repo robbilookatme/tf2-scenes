@@ -1,0 +1,103 @@
+// Choreo version 1
+event stoppoint "end"
+{
+  time 4.933003 -1.000000
+  param "noaction"
+}
+actor "soldier"
+{
+  channel "soldier"
+  {
+    event sequence "taunt_the_easy_breeze_soldier"
+    {
+      time 0.000000 4.933333
+      param "taunt_the_easy_breeze_soldier"
+      fixedlength
+    }
+  }
+  channel "face"
+  {
+    event speak "crack"
+    {
+      time 1.371267 1.690451
+      param "spy_taunt_neck_snap_spy_taunt_knuckle_crack"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "Taunt.YetiStandeeSoldierStep"
+    {
+      time 0.191057 0.895638
+      param "Taunt.YetiStandeeSoldierStep"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "Taunt.YetiStandeeSoldierStep"
+    {
+      time 1.262671 1.967252
+      param "Taunt.YetiStandeeSoldierStep"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "soldier_item_preview_soldier_cyoa_pda_clothes_rustle_light"
+    {
+      time 2.574008 3.148339
+      param "soldier_item_preview_soldier_taunt_clothes_swipe2"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "Taunt.YetiStandeeSoldierStep"
+    {
+      time 2.734820 3.258221
+      param "Taunt.YetiStandeeSoldierStep"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "soldier_item_preview_soldier_taunt_yeti_standee_soldier_clothes_rustle_light"
+    {
+      time 4.257529 4.933333
+      param "demo_taunt_neck_snap_demo_taunt_clothes_rustle"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "Taunt.YetiStandeeSoldierStep"
+    {
+      time 4.439129 4.920126
+      param "Taunt.YetiStandeeSoldierStep"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "soldier_taunt_the_easy_breeze_yawn"
+    {
+      time 0.052012 1.296230
+      param "soldier_taunt_the_easy_breeze_yawn"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "soldier_taunt_the_easy_breeze"
+    {
+      time 1.899729 4.933333
+      param "soldier_taunt_the_easy_breeze"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+  }
+}
+scalesettings
+{
+  "CChoreoView" "100"
+  "SceneRampTool" "100"
+  "ExpressionTool" "100"
+  "GestureTool" "100"
+  "RampTool" "100"
+}
+fps 60
+snap off

@@ -1,0 +1,129 @@
+// Choreo version 1
+event loop "loop"
+{
+  time 8.322223 -1.000000
+  param "2.366000"
+  loopcount "255"
+}
+actor "Engineer"
+{
+  channel "Engineer"
+  {
+    event sequence "item_preview"
+    {
+      time 0.000000 8.333334
+      param "taunt_tex_support"
+      fixedlength
+    }
+  }
+  channel "face"
+  {
+    event expression "player\engineer\emotion\emotion/happySmall"
+    {
+      time 0.023810 8.369048
+      param "player\engineer\emotion\emotion"
+      param2 "happySmall"
+      event_ramp
+      {
+        0.1060 1.0000
+        8.3452 1.0000
+      }
+    }
+  }
+  channel "sound effects"
+  {
+    event speak "engy_taunt_killertime_2_open"
+    {
+      time 0.318182 1.535846
+      param "engy_taunt_killertime_2_open"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "tex_support_keyboard_1second"
+    {
+      time 2.381440 3.575000
+      param "tex_support_keyboard_1second"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "tex_support_keyboard_1second"
+    {
+      time 5.397321 6.590881
+      param "tex_support_keyboard_1second"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "tex_support_keyboard_enter"
+    {
+      time 4.219284 4.645407
+      param "tex_support_keyboard_enter"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "tex_support_keyboard_1second"
+    {
+      time 3.312500 4.296899
+      param "tex_support_keyboard_1second"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "tex_support_keyboard_1second"
+    {
+      time 6.322569 7.306968
+      param "tex_support_keyboard_1second"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "tex_support_keyboard_1second"
+    {
+      time 7.322569 8.306968
+      param "tex_support_keyboard_1second"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "Taunt.LuxuryLoungeSit"
+    {
+      time 1.020215 1.774750
+      param "Taunt.LuxuryLoungeSit"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "Selection.HeavyClothesRustle"
+    {
+      time 1.455384 3.164590
+      param "Selection.HeavyClothesRustle"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+  }
+  channel "Voicelines"
+  {
+    event speak "tex_support_voice_intro"
+    {
+      time 1.549627 -1.000000
+      param "tex_support_voice_intro"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+  }
+}
+scalesettings
+{
+  "CChoreoView" "100"
+  "SceneRampTool" "100"
+  "ExpressionTool" "100"
+  "GestureTool" "100"
+  "RampTool" "100"
+}
+fps 60
+snap off

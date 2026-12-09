@@ -1,0 +1,64 @@
+// Choreo version 1
+actor "Engineer"
+{
+  channel "Engineer"
+  {
+    event sequence "item_preview"
+    {
+      time -0.013888 2.919446
+      param "taunt_tex_support_outro"
+      fixedlength
+    }
+  }
+  channel "face"
+  {
+  }
+  channel "sound effects"
+  {
+    event speak "engy_taunt_killertime_6_close"
+    {
+      time 1.064348 2.922570
+      param "engy_taunt_killertime_6_close"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "Taunt.WorkOutGetUp"
+    {
+      time 1.041620 2.368491
+      param "Taunt.WorkOutGetUp"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+    event speak "Weapon_BrandingIron.Draw"
+    {
+      time 0.073816 0.819757
+      param "Weapon_BrandingIron.Draw"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+  }
+  channel "Voicelines"
+  {
+    event speak "tex_support_voice_outro"
+    {
+      time 0.467192 -1.000000
+      param "tex_support_voice_outro"
+      fixedlength
+      cctype "cc_master"
+      cctoken ""
+    }
+  }
+}
+scalesettings
+{
+  "CChoreoView" "100"
+  "SceneRampTool" "100"
+  "ExpressionTool" "100"
+  "GestureTool" "100"
+  "RampTool" "100"
+}
+fps 60
+snap off
