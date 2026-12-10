@@ -30,7 +30,7 @@ actor "Heavy"
     }
     event speak "Taunt.SoldierKnuckleCrack"
     {
-      time 2.146807 2.465991
+      time 2.656611 2.975794
       param "Taunt.SoldierKnuckleCrack"
       fixedlength
       cctype "cc_master"
